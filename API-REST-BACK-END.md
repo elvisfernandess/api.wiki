@@ -27,5 +27,5 @@ O **_Spring Boot_** é um framework Java open source que tem como objetivo facil
 
 **Linguagem _JAVA_**
 
-O Java é uma linguagem de programação orientada a objetos e é uma das linguagens mais utilizadas pelas empresas na atualidade no desenvolvimento de aplicações WEB e Mobile. O Java foi criado em 1995 na empresa _Sun Microsystem_ por uma equipe chefiada por _James Gosling_ , conhecido como o pai do _Java_.
+O Java é uma linguagem de programação Orientada a Objetos e é uma das linguagens mais utilizadas pelas empresas na atualidade no desenvolvimento de aplicações WEB e Mobile. O Java foi criado em 1995 na empresa _Sun Microsystem_ por uma equipe chefiada por _James Gosling_ , conhecido como o pai do _Java_.
 
