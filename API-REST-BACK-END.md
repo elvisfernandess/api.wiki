@@ -39,7 +39,7 @@ O Java é uma linguagem de programação Orientada a Objetos e é uma das lingua
 
 ### **_PostgresSQL_**
 
-O _PostgreSQL _é um sistema gerenciador de banco de dados objeto relacional (**SGBDOR**);
+O **_PostgreSQL_** é um sistema gerenciador de banco de dados objeto relacional (**SGBDOR**);
 
 **SGBDOR:** Permite a representação de uma grande variedade de problemas usando um pequeno conjunto de conceitos simples. As regras e rotinas para tratamento da persistência dos dados podem ser criadas no próprio banco de dados relacional. 
 
