@@ -62,8 +62,8 @@ O **_PostgreSQL_** é um sistema gerenciador de banco de dados objeto relacional
 A persistência dos dados tem o objetivo de garantir que as informações serão armazenadas em um meio em que possam ser recuperadas de forma consistente. Ou seja, são registros permanentes e que não são perdidos quando há o encerramento da sessão. Como a persistência requer a gravação das informações em um meio não volátil, é preciso armazená-las em um Sistema Gerenciador de Banco de Dados — SGBD. 
 Esse armazenamento pode ser feito por meio de comandos SQL, que permitem a manipulação dos registros. 
 
-* Tarefas	                                                             Data de entrega	STATUS
-* Análise Teórica 	                                                03/11/2021	Concluída
+### Tarefas	                                                             
+* Análise Teórica 	                                                Data de entrega: 03/11/2021	STATUS:Concluída
 * Preparação do ambiente de desenvolvimento	                        17/11/2021	Á fazer
 * Criação do projeto e Importar projeto Maven	                        17/11/2021	Á fazer
 * Criar pacote Models	                                                24/11/2021	Á fazer
