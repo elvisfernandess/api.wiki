@@ -45,6 +45,16 @@ O _PostgreSQL _é um sistema gerenciador de banco de dados objeto relacional (**
 
 **Vantagens**: São extremamente confiáveis e mais eficientes, se comparados à maioria dos SGBDs orientados a objetos disponíveis no mercado.
 
-
+**Aplicações PostgresSQL**
+* Heranças de tabelas;
+* Integridade de dados referencial via chaves estrangeiras;
+* Tipos de dados definidos pelo usuário;
+* Controle de concorrência multiversionado;
+* Recuperação de informações point-in-time;
+* Replicação assíncrona de dados;
+* Subconsultas;
+* Transações aninhadas via savepoints;
+* Controle de acesso aos dados; e
+* Tablespaces.
 
 
