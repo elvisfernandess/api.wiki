@@ -3,3 +3,9 @@
 ![](https://phpenthusiast.com/theme/assets/images/blog/what_is_rest_api.png?021019a)
 
 API REST é uma interface de programação de aplicações que está em conformidade com as restrições do estilo de arquitetura REST, permitindo a interação com serviços web RESTful, ou seja, API RESTful é uma interface que fornece dados em um formato padronizado baseado em requisições HTTP, ela fica rodando no servidor até que aconteça uma requisição.
+
+As APIs Restful aumentam o desempenho para situações de concorrência, ou seja, quando muitas requisições estão sendo feitas ao mesmo tempo.
+
+
+
+
