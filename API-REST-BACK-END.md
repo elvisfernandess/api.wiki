@@ -63,10 +63,18 @@ A persistência dos dados tem o objetivo de garantir que as informações serão
 Esse armazenamento pode ser feito por meio de comandos SQL, que permitem a manipulação dos registros. 
 
 ### Tarefas	                                                             
-* Análise Teórica 	                                                03/11/2021	**STATUS**:Concluída
-* Preparação do ambiente de desenvolvimento	                        17/11/2021	**STATUS**:Á fazer
-* Criação do projeto e Importar projeto Maven	                        17/11/2021	**STATUS**:Á fazer
-* Criar pacote Models	                                                24/11/2021	**STATUS**:Á fazer
+* Análise Teórica
+Data de entrega: 03/11/2021	
+STATUS:Concluída
+
+* Preparação do ambiente de desenvolvimento	
+Data de entrega: 17/11/202
+STATUS:Á fazer
+
+* Criação do projeto e Importar projeto Maven	
+Data de entrega:17/11/2021	**STATUS**:Á fazer
+* Criar pacote Models
+Data de entrega: 24/11/2021	**STATUS**:Á fazer
 * Criação das classes Java dentro do pacote.models	                01/12/2021	**STATUS**:Á fazer
 * Configuração do banco de dados no arquivo application.properties	08/12/2021	**STATUS**:Á fazer
 * Criação do banco de dados local	                                15/12/2021	**STATUS**:Á fazer
