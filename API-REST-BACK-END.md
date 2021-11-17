@@ -14,7 +14,7 @@ As APIs Restful aumentam o desempenho para situações de concorrência, ou seja
 
 **DELETE**: Requisição para excluir um dado.
 
-Essas métodos são acessadas por meio de Endpoints, que são as URLs nas quais são feitas as requisições. Cada requisição aos endpoints é composta por:
+Essas métodos (GET,  POST,  PUT e  DELETE) são acessadas por meio de Endpoints, que são as URLs nas quais são feitas as requisições. Cada requisição aos endpoints é composta por:
 * O método HTTP;
 * Um cabeçalho requisição, que pode conter informações como dados de autenticação da API, dados de origem da requisição e formato do retorno.
 
