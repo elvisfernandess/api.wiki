@@ -75,30 +75,55 @@ STATUS:Á fazer
 Data de entrega:17/11/2021	**STATUS**:Á fazer
 
 * Criar pacote Models
-Data de entrega: 24/11/2021	**STATUS**:Á fazer
+Data de entrega: 24/11/2021	
+STATUS:Á fazer
 
-* Criação das classes Java dentro do pacote.models	                01/12/2021	**STATUS**:Á fazer
+* Criação das classes Java dentro do pacote.models	
+Data de entrega: 01/12/2021	
+STATUS**:Á fazer
 
-* Configuração do banco de dados no arquivo application.properties	08/12/2021	**STATUS**:Á fazer
+* Configuração do banco de dados no arquivo application.properties	
+Data de entrega: 08/12/2021	
+STATUS: Á fazer
 
-* Criação do banco de dados local	                                15/12/2021	**STATUS**:Á fazer
+* Criação do banco de dados local	
+Data de entrega: 15/12/2021	
+STATUS: Á fazer
 
-* Teste de conexão da aplicação com o banco de dados	                22/12/2021	**STATUS**:Á fazer
+* Teste de conexão da aplicação com o banco de dados
+Data de entrega: 22/12/2021	
+STATUS: Á fazer
 
-* Adicionar valores ao banco de dados 	                                29/12/2021	**STATUS**:Á fazer
+* Adicionar valores ao banco de dados
+Data de entrega: 29/12/2021	
+STATUS: Á fazer
 
-* Criar Repositório para as classes Java	                        05/01/2022	**STATUS**:Á fazer
+* Criar Repositório para as classes Java	
+Data de entrega: 05/01/2022	
+STATUS: Á fazer
 
-* Criar Métodos com persistência para banco de dados	                12/01/2022	**STATUS**:Á fazer
+* Criar Métodos com persistência para banco de dados
+Data de entrega: 12/01/2022	
+STATUS: Á fazer
 
-* Testando a aplicação utilizando Postman	                        19/01/2022	**STATUS**:Á fazer
+* Testando a aplicação utilizando Postman	
+Data de entrega: 19/01/2022	
+STATUS: Á fazer
 
-* Teste de Acessar a API	                                        26/01/2022	**STATUS**:Á fazer
+* Teste de Acessar a API	
+Data de entrega: 26/01/2022
+STATUS: Á fazer
 
-* Documentação do Relatório	                                        02/02/2022	**STATUS**:Á fazer
+* Documentação do Relatório
+Data de entrega: 02/02/2022
+STATUS: Á fazer
 
-* Revisão do Relatório	                                                09/02/2022	**STATUS**:Á fazer
+* Revisão do Relatório
+Data de entrega: 09/02/2022	
+STATUS: Á fazer
 
-* Apresentação do Projeto 	                                        16/02/2022	**STATUS**:Á fazer
+* Apresentação do Projeto 
+Data de entrega: 16/02/2022
+STATUS: Á fazer
 
 
