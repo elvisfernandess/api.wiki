@@ -73,19 +73,32 @@ STATUS:Á fazer
 
 * Criação do projeto e Importar projeto Maven	
 Data de entrega:17/11/2021	**STATUS**:Á fazer
+
 * Criar pacote Models
 Data de entrega: 24/11/2021	**STATUS**:Á fazer
+
 * Criação das classes Java dentro do pacote.models	                01/12/2021	**STATUS**:Á fazer
+
 * Configuração do banco de dados no arquivo application.properties	08/12/2021	**STATUS**:Á fazer
+
 * Criação do banco de dados local	                                15/12/2021	**STATUS**:Á fazer
+
 * Teste de conexão da aplicação com o banco de dados	                22/12/2021	**STATUS**:Á fazer
+
 * Adicionar valores ao banco de dados 	                                29/12/2021	**STATUS**:Á fazer
+
 * Criar Repositório para as classes Java	                        05/01/2022	**STATUS**:Á fazer
+
 * Criar Métodos com persistência para banco de dados	                12/01/2022	**STATUS**:Á fazer
+
 * Testando a aplicação utilizando Postman	                        19/01/2022	**STATUS**:Á fazer
+
 * Teste de Acessar a API	                                        26/01/2022	**STATUS**:Á fazer
+
 * Documentação do Relatório	                                        02/02/2022	**STATUS**:Á fazer
+
 * Revisão do Relatório	                                                09/02/2022	**STATUS**:Á fazer
+
 * Apresentação do Projeto 	                                        16/02/2022	**STATUS**:Á fazer
 
 
