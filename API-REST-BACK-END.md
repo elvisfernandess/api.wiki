@@ -21,8 +21,8 @@ Essas métodos (GET,  POST,  PUT e  DELETE) são acessadas por meio de Endpoints
 * Um cabeçalho requisição, que pode conter informações como dados de autenticação da API, dados de origem da requisição e formato do retorno.
 
 ### Spring boot
-O _Spring Boot_ é um framework Java open source que tem como objetivo facilitar esse processo em aplicações Java. Conseqüentemente, ele traz mais agilidade para o processo de desenvolvimento, uma vez que os desenvolvedores conseguem reduzir o tempo gasto com as configurações iniciais.
+O **_Spring Boot_** é um framework Java open source que tem como objetivo facilitar esse processo em aplicações Java. Conseqüentemente, ele traz mais agilidade para o processo de desenvolvimento, uma vez que os desenvolvedores conseguem reduzir o tempo gasto com as configurações iniciais.
 
-Framework: é um conjunto de códigos genéricos capaz de unir trechos de um projeto de desenvolvimento
+**_Framework_**: é um conjunto de códigos genéricos capaz de unir trechos de um projeto de desenvolvimento
 
 
