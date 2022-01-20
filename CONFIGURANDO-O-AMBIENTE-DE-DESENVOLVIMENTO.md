@@ -24,7 +24,7 @@ A IDE Eclipse IDE for Enterprise Java and Web Developers Ferramentas para desenv
 4.3	Configurar Workspace (Clicar no botão Launch)
 
 **1.2)	Validação da Configuração do ambiente de desenvolvimento**
-
+[TESTE](https://drive.google.com/file/d/1SRulpI3sl8aHqT5XLbSU03y7usGAYakp/view?usp=sharing)
 
 
 
