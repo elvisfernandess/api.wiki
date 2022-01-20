@@ -117,5 +117,3 @@ public class Temperatura implements Serializable {
 
 }
 
-
-
