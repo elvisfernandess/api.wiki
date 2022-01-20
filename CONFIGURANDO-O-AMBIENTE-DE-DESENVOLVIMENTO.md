@@ -18,9 +18,12 @@
 1.	 link: https://www.eclipse.org/downloads/packages/release/2021-12/r/eclipse-ide-enterprise-java-and-web-developers
 2.	Fazer o download do Eclipse IDE for Enterprise Java and Web Developers para Windows:
 
-[Tela do Eclipse](https://drive.google.com/file/d/1SRulpI3sl8aHqT5XLbSU03y7usGAYakp/view?usp=sharing)
+[Figura 1 - Tela do Eclipse](https://drive.google.com/file/d/1SRulpI3sl8aHqT5XLbSU03y7usGAYakp/view?usp=sharing)
 
 3.	Clicar no Botão Download
+
+[Figura 2 - Tela do Eclipse](https://drive.google.com/file/d/1jjsbd7lkR9_LHMqjwM4Z_p6MdrsB6sgZ/view?usp=sharing)
+
 4.	Instalar o Software
 4.1	Extrair os arquivos zipados
 4.2	Clicar no aplicativo Eclipse
