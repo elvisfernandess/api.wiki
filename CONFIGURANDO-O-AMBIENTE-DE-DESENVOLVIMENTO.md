@@ -34,12 +34,15 @@
 
 4.2	Clicar no aplicativo Eclipse
 
+[Figura 5](https://drive.google.com/file/d/1wYAMAKD_Iki_DPnLK_WHgy7crNqWeE0-/view?usp=sharing)
+
 4.3	Configurar Workspace (Clicar no botão Launch)
 
-
-
+[Figura 6]()
 
 **1.2)	Validação da Configuração do ambiente de desenvolvimento**
+
+[Figura 7]()
 
 
 
