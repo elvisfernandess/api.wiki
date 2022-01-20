@@ -75,6 +75,7 @@
 **3.3	Desenvolvimento do Código da Classe Temperatura**
 
 4) Configurar o banco de dados no arquivo application.properties
+
 •	Abrir o arquivo application.properties
 
 
