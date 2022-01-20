@@ -81,13 +81,13 @@
 **4.1	Desenvolvimento do Código do Arquivo de Banco de Dados**
 
 
-spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
+`spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true`
 
-#Banco local - Elvis
-spring.datasource.url= jdbc:postgresql://localhost:5432/temperatura_apirest
-spring.datasource.username=postgres
-spring.datasource.password=banco123
-spring.jpa.hibernate.ddl-auto=update
+`#Banco local - Elvis`
+`spring.datasource.url= jdbc:postgresql://localhost:5432/temperatura_apirest`
+`spring.datasource.username=postgres`
+`spring.datasource.password=banco123`
+`spring.jpa.hibernate.ddl-auto=update`
 
 
 Em que:
