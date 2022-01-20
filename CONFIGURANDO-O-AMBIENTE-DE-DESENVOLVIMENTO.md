@@ -1,17 +1,20 @@
-``A IDE Eclipse IDE for Enterprise Java and Web Developers Ferramentas para desenvolvedores que trabalham com aplicativos Java e Web, incluindo um IDE Java, ferramentas para JavaScript, TypeScript, JavaServer Pages and Faces, Yaml, Markdown, Web Services, JPA e Data Tools, Maven e Gradle, Git e muito mais. Este pacote inclui:``
-``• Plataforma de ferramentas de dados``
+A IDE Eclipse IDE for Enterprise Java and Web Developers Ferramentas para desenvolvedores que trabalham com aplicativos Java e Web, incluindo um IDE Java, ferramentas para JavaScript, TypeScript, JavaServer Pages and Faces, Yaml, Markdown, Web Services, JPA e Data Tools, Maven e Gradle, Git e muito mais. Este pacote inclui:
 
-``• Integração Git para Eclipse``
+• Plataforma de ferramentas de dados
 
-``• Ferramentas de Desenvolvimento Java Eclipse``
+• Integração Git para Eclipse
 
-``• Ferramentas do desenvolvedor Eclipse Java EE``
+• Ferramentas de Desenvolvimento Java Eclipse
 
-``• Integração Maven para Eclipse``
+• Ferramentas do desenvolvedor Eclipse Java EE
 
-``• Lista de Tarefas Mylyn``
+• Integração Maven para Eclipse
 
-``• Ambiente de Desenvolvimento de Plug-in Eclipse``
+• Lista de Tarefas Mylyn
 
-``**1.1)	Procedimento para Configurar o ambiente de desenvolvimento**``
+• Ambiente de Desenvolvimento de Plug-in Eclipse
+
+1.1)	Procedimento para Configurar o ambiente de desenvolvimento
+1.	 link: https://www.eclipse.org/downloads/packages/release/2021-12/r/eclipse-ide-enterprise-java-and-web-developers
+2.	Fazer o download do Eclipse IDE for Enterprise Java and Web Developers para Windows:
 
