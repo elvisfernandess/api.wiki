@@ -1,4 +1,4 @@
-![TESTE](https://drive.google.com/file/d/1SRulpI3sl8aHqT5XLbSU03y7usGAYakp/view?usp=sharing)A IDE Eclipse IDE for Enterprise Java and Web Developers Ferramentas para desenvolvedores que trabalham com aplicativos Java e Web, incluindo um IDE Java, ferramentas para JavaScript, TypeScript, JavaServer Pages and Faces, Yaml, Markdown, Web Services, JPA e Data Tools, Maven e Gradle, Git e muito mais. Este pacote inclui:
+![](https://drive.google.com/file/d/1SRulpI3sl8aHqT5XLbSU03y7usGAYakp/view?usp=sharing)A IDE Eclipse IDE for Enterprise Java and Web Developers Ferramentas para desenvolvedores que trabalham com aplicativos Java e Web, incluindo um IDE Java, ferramentas para JavaScript, TypeScript, JavaServer Pages and Faces, Yaml, Markdown, Web Services, JPA e Data Tools, Maven e Gradle, Git e muito mais. Este pacote inclui:
 
 • Plataforma de ferramentas de dados
 
