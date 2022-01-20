@@ -30,6 +30,8 @@
 
 4.1	Extrair os arquivos zipados
 
+[Figura 4](https://drive.google.com/file/d/1JSxSMAUqhb0op_9HEbxk6sWTkfmOIrOo/view?usp=sharing)
+
 4.2	Clicar no aplicativo Eclipse
 
 4.3	Configurar Workspace (Clicar no botão Launch)
