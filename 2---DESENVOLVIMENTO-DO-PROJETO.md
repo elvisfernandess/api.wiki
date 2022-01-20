@@ -208,15 +208,16 @@ Em que:
 
 •	Configurar
 
-1-	Apertar Enter (no teclado)
+        1-	Apertar Enter (no teclado)
 
-2-	Apertar Enter (no teclado)
+        2-	Apertar Enter (no teclado)
 
-3-	Apertar Enter (no teclado)
+        3-	Apertar Enter (no teclado)
 
-4-	Apertar Enter (no teclado)
+        4-	Apertar Enter (no teclado)
 
-5-	Digitar a senha banco123
+        5-	Digitar a senha banco123
 
-6-	Apertar Enter (no teclado)
+        6-	Apertar Enter (no teclado)
+
 
