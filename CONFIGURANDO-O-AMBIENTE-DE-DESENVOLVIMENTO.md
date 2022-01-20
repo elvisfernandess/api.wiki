@@ -18,9 +18,12 @@ A IDE Eclipse IDE for Enterprise Java and Web Developers Ferramentas para desenv
 1.	 link: https://www.eclipse.org/downloads/packages/release/2021-12/r/eclipse-ide-enterprise-java-and-web-developers
 2.	Fazer o download do Eclipse IDE for Enterprise Java and Web Developers para Windows:
 3.	Clicar no Botão Download
+4.	Instalar o Software
+4.1	Extrair os arquivos zipados
+4.2	Clicar no aplicativo Eclipse
+4.3	Configurar Workspace (Clicar no botão Launch)
 
-
-
+**1.2)	Validação da Configuração do ambiente de desenvolvimento
 
 
 
