@@ -42,7 +42,7 @@
 
 **1.2)	Validação da Configuração do ambiente de desenvolvimento**
 
-[Figura 7]()
+[Figura 7](https://drive.google.com/file/d/1aI9XGAHvZchnLN85QT8dkoQCughMYL36/view?usp=sharing)
 
 
 
