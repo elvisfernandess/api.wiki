@@ -22,6 +22,8 @@
 
 3.	Clicar no Botão Download
 
+[Figura 2 - Tela do Eclipse](https://drive.google.com/file/d/1jjsbd7lkR9_LHMqjwM4Z_p6MdrsB6sgZ/view?usp=sharing)
+
 4.	Instalar o Software
 
 4.1	Extrair os arquivos zipados
@@ -30,7 +32,7 @@
 
 4.3	Configurar Workspace (Clicar no botão Launch)
 
-[Figura 2 - Tela do Eclipse](https://drive.google.com/file/d/1jjsbd7lkR9_LHMqjwM4Z_p6MdrsB6sgZ/view?usp=sharing)
+
 
 
 **1.2)	Validação da Configuração do ambiente de desenvolvimento**
