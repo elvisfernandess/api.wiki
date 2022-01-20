@@ -150,3 +150,9 @@ Em que:
 
 •	Senha do banco de dados: banco123
 
+5) Instalação do Banco de Dados PostgresSQL
+
+•	Acessar o link: https://www.postgresql.org/
+
+•	Clicar em Download
+
