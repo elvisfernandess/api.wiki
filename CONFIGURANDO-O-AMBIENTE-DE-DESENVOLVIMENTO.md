@@ -38,7 +38,7 @@
 
 4.3	Configurar Workspace (Clicar no botão Launch)
 
-[Figura 6]()
+[Figura 6](https://drive.google.com/file/d/1Jy_j9pgY1MpOt0UfwaEi6ObgVsdfWZfi/view?usp=sharing)
 
 **1.2)	Validação da Configuração do ambiente de desenvolvimento**
 
