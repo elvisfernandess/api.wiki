@@ -41,3 +41,20 @@
 **2.5	Importar o arquivo Maven gerado (apirest)**
 
 •	Clicar em Import projects
+
+•	Selecionar Maven > Existing Maven Projects
+
+•	Clicar em Next
+
+•	Selecionar a pasta do o arquivo Maven (gerado e extraído)
+
+•	Clicar em Finish
+
+**2.6 Estrutura do arquivo Maven Base**
+
+3	Desenvolvimento do Projeto
+
+**3.1	Criação do Pacote Models**
+
+•	Clicar com o botão direito do mouse em apirest > New > Package
+
