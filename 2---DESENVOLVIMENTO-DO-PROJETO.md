@@ -220,4 +220,8 @@ Em que:
 
         6-	Apertar Enter (no teclado)
 
+•	Criar o banco de dados com o seguinte comando: 
+
+**create database temperatura_apirest;**
+
 
