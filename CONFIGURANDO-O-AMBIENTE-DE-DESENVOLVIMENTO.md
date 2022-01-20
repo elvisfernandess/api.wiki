@@ -1,10 +1,16 @@
 A IDE Eclipse IDE for Enterprise Java and Web Developers Ferramentas para desenvolvedores que trabalham com aplicativos Java e Web, incluindo um IDE Java, ferramentas para JavaScript, TypeScript, JavaServer Pages and Faces, Yaml, Markdown, Web Services, JPA e Data Tools, Maven e Gradle, Git e muito mais. Este pacote inclui:
 • Plataforma de ferramentas de dados
+
 • Integração Git para Eclipse
+
 • Ferramentas de Desenvolvimento Java Eclipse
+
 • Ferramentas do desenvolvedor Eclipse Java EE
+
 • Integração Maven para Eclipse
+
 • Lista de Tarefas Mylyn
+
 • Ambiente de Desenvolvimento de Plug-in Eclipse
 
 **1.1)	Procedimento para Configurar o ambiente de desenvolvimento**
