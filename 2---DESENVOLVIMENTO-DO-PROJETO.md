@@ -1,6 +1,6 @@
 **2.1	Acessar o link: https://start.spring.io/**
 
-2.2	Requisitos de Projeto:
+**2.2	Requisitos de Projeto:**
 
 •	Padrão: Maven Project
 
@@ -23,3 +23,14 @@
 •	Packging: Jar
 
 •	Java: 11
+
+**2.3	Dependências:**
+
+•	Spring Boot DevTools: Fornece reinicializações rápidas de aplicativos, LiveReload e configurações para uma experiência de desenvolvimento aprimorada.
+
+•	Spring Web WebBuild web: Criar aplicativos web, incluindo RESTful, usando Spring MVC. Usa o Apache Tomcat como o contêiner incorporado padrão.
+
+•	Spring Data JPA: Persistir dados em armazenamentos SQL com Java Persistence API usando Spring Data e Hibernate.
+
+•	PostgreSQL Driver: Um driver JDBC e R2DBC que permite que programas Java se conectem a um banco de dados PostgreSQL usando código Java padrão independente de banco de dados..
+
