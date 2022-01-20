@@ -224,4 +224,19 @@ Em que:
 
 **create database temperatura_apirest;**
 
+•	Acessar o banco de dados temperatura_apirest
+
+6)	Testando a conexão da aplicação com o banco de dados
+
+•	Botão direito em ApiRestApplication.java
+
+•	Run as > 1 Java Application
+
+•	Clicar em Permitir Acesso
+
+•	Tela de Conexão Estabelecida
+
+•	Verificando a criação das tabelas geradas no banco de dados PostgresSQL
+
+•	Digitar o comando: \dt
 
