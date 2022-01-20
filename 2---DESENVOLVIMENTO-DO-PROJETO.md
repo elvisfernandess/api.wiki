@@ -1,5 +1,7 @@
 **2.1	Acessar o link: https://start.spring.io/**
 
+
+
 **2.2	Requisitos de Projeto:**
 
 •	Padrão: Maven Project
@@ -34,3 +36,4 @@
 
 •	PostgreSQL Driver: Um driver JDBC e R2DBC que permite que programas Java se conectem a um banco de dados PostgreSQL usando código Java padrão independente de banco de dados..
 
+**2.4	Gerar o arquivo Maven (Clicar no botão GENERATE)**
