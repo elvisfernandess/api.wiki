@@ -156,3 +156,67 @@ Em que:
 
 •	Clicar em Download
 
+•	Clicar em Windows
+
+•	Clicar em Download the installer
+
+•	Selecionar a versão 14.1 para Windows 64 bits
+
+•	Clicar em Salvar arquivo
+
+•	Abrir o aplicativo postgresql-14.1-1-windows-x64
+
+•	Clicar em Next
+
+•	Escolher o diretório de Instalação
+
+•	Clicar em Next
+
+•	Selecionar os componentes
+
+•	Clicar em Next
+
+•	Escolher o diretório de dados
+
+•	Clicar em Next
+
+•	Digitar uma senha para o superusuário postgres
+
+•	Senha escolhida: banco123
+
+•	Clicar no botão Next
+
+•	Selecionar o número da Porta 
+
+•	Clicar em Next
+
+•	Selecionar o local do banco de dados (cluster)
+
+•	Default Locale
+
+•	Clicar em Next
+
+•	Clicar em Next
+
+•	Clicar em Next
+
+•	Clicar em Finish
+
+**5.1	Criação do Banco de Dados Local**
+
+•	Abrir o SQL Shell (psql)
+
+•	Configurar
+
+1-	Apertar Enter (no teclado)
+
+2-	Apertar Enter (no teclado)
+
+3-	Apertar Enter (no teclado)
+
+4-	Apertar Enter (no teclado)
+
+5-	Digitar a senha banco123
+
+6-	Apertar Enter (no teclado)
+
